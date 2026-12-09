@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Интерактивный сайт-карта | МКОУ «СОШ № 30»</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <button class="tab-btn active" data-tab="tab1">Main</button>
+    <button class="tab-btn" data-tab="tab2">Information</button>
+    <button class="tab-btn" data-tab="tab3">Credits</button>
+  </header>
+
+  <!-- Main -->
+  <div class="tab-pane active" id="tab1">
+    <!-- Сюда добавишь карту школы -->
+  </div>
+
+  <!-- Information -->
+  <div class="tab-pane" id="tab2">
+    <div id="tab-about" class="tab-content">
+  <div class="about-container">
+    
+    <!-- Заголовок и приветствие -->
+    <header class="about-header">
+      <h1>МКОУ «СОШ № 30»</h1>
+      <p class="subtitle">Интерактивный путеводитель для учеников, родителей и гостей школы</p>
+    </header>
+
+    <!-- Сетка Bento Grid -->
+    <div class="bento-grid">
+      
+      <!-- Карточка 1: Цифры -->
+      <div class="bento-card stat-card">
+        <span class="badge">История</span>
+        <div class="big-number">1958</div>
+        <p>Год основания школы. Более 65 лет традиций и знаний в Миассе.</p>
+      </div>
+
+      <!-- Карточка 2: Директор -->
+      <div class="bento-card director-card">
+        <span class="badge">Руководство</span>
+        <h3>Журавлева Ирина Анатольевна</h3>
+        <p class="role">Директор школы</p>
+        <p class="hint">Приёмная находится на 1-м этаже, крыло администрации.</p>
+        <button class="map-link-btn" data-target="director-office">📍 Показать на карте</button>
+      </div>
+
+      <!-- Карточка 3: Контакты -->
+      <div class="bento-card contacts-card">
+        <span class="badge">Связь и адрес</span>
+        <ul class="info-list">
+          <li><strong>Адрес:</strong> г. Миасс, ул. Орловская, д. 48</li>
+          <li><strong>Телефон:</strong> <a href="tel:+73513554783">+7 (351) 355-47-83</a></li>
+          <li><strong>Email:</strong> <a href="mailto:oo30@miass.gov74.ru">oo30@miass.gov74.ru</a></li>
+          <li><strong>Сайт:</strong> <a href="https://s30-miass.educhel.ru/" target="_blank">s30-miass.educhel.ru/ ↗</a></li>
+        </ul>
+      </div>
+
+      <!-- Карточка 4: Расписание звонков (широкая) -->
+      <div class="bento-card schedule-card span-2">
+        <div class="card-top">
+          <span class="badge">Навигация по времени</span>
+          <h3>Расписание звонков </h3>
+        <div class="accordion-item">
+          <button class="accordion-header">Рассписание звонков на <strong>понедельник</strong>, <strong>четверг</strong> <span class="icon">+</span></button>
+          
+          <div class="accordion-body">
+          <p class="bells-grid">
+            <p class="bell-item"><span>0 урок</span> <b>08:00 – 08:20</b></p>
+            <p class="bell-item"><span>1 урок</span> <b>08:30 – 9:10</b></p>
+            <p class="bell-item"><span>2 урок</span> <b>9:20 – 10:00</b></p>
+            <p class="bell-item"><span>3 урок</span> <b>10:10 – 10:50</b></p>
+            <p class="bell-item"><span>4 урок</span> <b>11:00 – 11:40</b></p>
+            <p class="bell-item"><span>5 урок</span> <b>11:45 – 12:25</b></p>
+            <p class="bell-item"><span>6 урок</span> <b>12:35 – 13:15</b></p>
+            <p class="bell-item"><span>7 урок</span> <b>13:25 – 14:05</b></p>
+            <p class="bell-item"><span>8 урок</span> <b>14:15 – 14:55</b></p>
+            <p class="bell-item"><span>9 урок</span> <b>15:00 – 15:40</b></p>
+            <p class="bell-item"><span>10 урок</span> <b>15:45 – 16:25</b></p>
+            <p class="bell-item"><span>11 урок</span> <b>16:30 – 17:10</b></p>
+          </p>
+        </div>
+      </div>
+      <div class="accordion-item">
+          <button class="accordion-header">Рассписание звонков на <strong>вторник</strong>-<strong>среда</strong>-<strong>пятница</strong> <span class="icon">+</span></button>
+          
+          <div class="accordion-body">
+          <p class="bells-grid">
+            <p class="bell-item"><span>1 урок</span> <b>08:00 – 8:40</b></p>
+            <p class="bell-item"><span>2 урок</span> <b>8:55 – 9:35</b></p>
+            <p class="bell-item"><span>3 урок</span> <b>9:50 – 10:30</b></p>
+            <p class="bell-item"><span>4 урок</span> <b>10:40 – 11:20</b></p>
+            <p class="bell-item"><span>5 урок</span> <b>11:30 – 12:10</b></p>
+            <p class="bell-item"><span>6 урок</span> <b>12:25 – 13:05</b></p>
+            <p class="bell-item"><span>7 урок</span> <b>13:15 – 13:55</b></p>
+            <p class="bell-item"><span>8 урок</span> <b>14:10 – 14:50</b></p>
+            <p class="bell-item"><span>9 урок</span> <b>15:05 – 15:45</b></p>
+            <p class="bell-item"><span>10 урок</span> <b>15:50 – 16:30</b></p>
+            <p class="bell-item"><span>11 урок</span> <b>16:35 – 17:15</b></p>
+            <p class="bell-item"><span>11 урок</span> <b>17:20 – 18:00</b></p>
+          </p>
+        </div>
+        </div>
+      </div>
+
+      <!-- Карточка 5: Важные точки -->
+      <div class="bento-card places-card">
+        <span class="badge">Куда идти?</span>
+        <h3>Важные кабинеты</h3>
+        <div class="quick-places">
+          <button class="place-chip" data-target="canteen">🍽 Столовая (1 этаж)</button>
+          <button class="place-chip" data-target="med">🩺 Медпункт (1 этаж)</button>
+          <button class="place-chip" data-target="library">📚 Библиотека (3 этаж)</button>
+          <button class="place-chip" data-target="gym">🏀 Спортзал (4 этаж)</button>
+        </div>
+      </div>
+
+    </div>
+
+    <section class="faq-section">
+      <h2>Частые вопросы новичков</h2>
+      
+      <div class="accordion-item">
+        <button class="accordion-header">Где оставить верхнюю одежду и сменку? <span class="icon">+</span></button>
+        <div class="accordion-body">
+          <p>Гардероб находится в подвале, лестница в который на 1-м этаже сразу после главного входа. Сменную обувь лучше носить в подписанном мешке.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-header">К кому обратиться, если возникла проблема или стресс? <span class="icon">+</span></button>
+        <div class="accordion-body">
+          <p>В школе работает кабинет психолого-педагогического сопровождения. Также всегда доступен круглосуточный бесплатный телефон доверия: <b>8-800-707-02-01</b>.</p>
+        </div>
+      </div>
+    </section>
+
+  </div>
+  </div>
+
+  <!-- Credits -->
+  <div class="tab-pane" id="tab3">Made by ordinary 16 y.o. guy</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
