@@ -41,3 +41,18 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 });
+function time(){
+const timeEl = document.querySelector('.time');
+if (!timeEl) return;
+const now = new Date();
+let hour = String(now.getHours()).padStart(2, '0');
+const minutes = String(now.getMinutes()).padStart(2, '0');
+timeEl.textContent = `${hour}:${minutes}`;
+}
+time();
+const now = new Date();
+const msUntilNextMinute = (60 - now.getSeconds()) * 1000 - now.getMilliseconds();
+setTimeout(() => {
+    updateTime();
+    setInterval(updateTime, 60000);
+  }, msUntilNextMinute);
