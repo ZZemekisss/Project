@@ -38,12 +38,12 @@ body {
 }
 
 .tab-btn:hover:not(.active) {
-  background-color: #231e61;
+  background-color: #a4a0d8;
   color: #ffffff;
 }
 
 .tab-btn.active {
-  background-color: #007bff;
+  background-color: #231e61;
   color: #ffffff;
 }
 
@@ -349,3 +349,4 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
